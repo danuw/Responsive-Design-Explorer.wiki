@@ -1,4 +1,4 @@
-<In progress ... :) >
+---== In progress ... :) ==---
 #Welcome to the Responsive-Design-Explorer wiki!
 
 ##Intro
